@@ -277,8 +277,7 @@ Copies of Clean Code at Riverside before: 0
 21:26:44.816 INFO  [main] c.a.library.service.CatalogService - Transferred copy copy-1 of 'Clean Code' from branch-1 to branch-2
 Copies of Clean Code at Riverside after: 1
 
-=== 9. Recommendations from borrowing history ===
-21:26:44.817 INFO  [main] c.a.library.service.LendingService - Checked out copy copy-5 of 'Designing Data-Intensive Applications' to patron patron-1 (loan loan-4, due 2027-01-03)
+... (sections 9 and 10, recommendations and the inventory snapshot, follow in the same style)
 ```
 
 ## Assumptions and limitations
